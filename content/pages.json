@@ -1,0 +1,108 @@
+{
+  "collections": {
+    "pages": [
+      {
+        "id": "listen",
+        "values": {
+          "title": "Listen",
+          "slug": "listen",
+          "body": [
+            {
+              "id": "m0",
+              "type": "richtext",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "The songs are under the name Ada Voss. There are nine of them. The newer ones are shorter."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "published"
+        }
+      },
+      {
+        "id": "dates",
+        "values": {
+          "title": "Dates",
+          "slug": "dates",
+          "body": [
+            {
+              "id": "m0",
+              "type": "richtext",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Friday is the room on Harbour Street. The set is forty minutes, and it starts when the room is ready, which is close to nine."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "The next Friday after that is in January. It will be written here when the room is booked."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "published"
+        }
+      },
+      {
+        "id": "write",
+        "values": {
+          "title": "Write",
+          "slug": "write",
+          "body": [
+            {
+              "id": "m0",
+              "type": "richtext",
+              "text": {
+                "type": "doc",
+                "content": [
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Leave a note at the door of the room on the night, or with the person taking the money."
+                      }
+                    ]
+                  },
+                  {
+                    "type": "paragraph",
+                    "content": [
+                      {
+                        "type": "text",
+                        "text": "Say what it is about in the first line."
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

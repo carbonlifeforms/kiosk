@@ -1,0 +1,38 @@
+id = "front"
+name = "Front page"
+version = 1
+runtime = "none"
+
+[[singleton]]
+id = "home"
+name = "Front page"
+
+[[singleton.field]]
+id = "name"
+type = "text"
+required = true
+help = "The name."
+
+[[singleton.field]]
+id = "line"
+type = "text"
+help = "The line under the name."
+
+[[singleton.field]]
+id = "links"
+type = "repeat"
+help = "The lines under the name."
+
+[[singleton.field.field]]
+id = "label"
+type = "text"
+
+[[singleton.field.field]]
+id = "url"
+type = "text"
+help = "A path on this site, or a full address."
+
+[[singleton.field]]
+id = "note"
+type = "text"
+widget = "textarea"

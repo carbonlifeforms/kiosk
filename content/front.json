@@ -1,0 +1,25 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "Ada Voss",
+        "line": "Plays on Friday.",
+        "links": [
+          {
+            "label": "Listen",
+            "url": "/listen"
+          },
+          {
+            "label": "Dates",
+            "url": "/dates"
+          },
+          {
+            "label": "Write",
+            "url": "/write"
+          }
+        ]
+      }
+    }
+  }
+}

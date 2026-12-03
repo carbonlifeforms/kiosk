@@ -1,0 +1,10 @@
+{{ $home := .Site.Plugins.front.home }}
+<section class="kiosk">
+  <h1>{{ $home.name }}</h1>
+  <p class="line">{{ $home.line }}</p>
+  <ul>
+    {{ range $home.links }}
+    <li><a href="{{ .url }}">{{ .label }}</a></li>
+    {{ end }}
+  </ul>
+</section>
